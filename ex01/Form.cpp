@@ -12,11 +12,26 @@
 
 #include "Form.hpp"
 
-Form::Form() : _name("Default"), _isSigned(false), _sign(150), _exec(150) { }
+Form::Form() :
+	_name("Default"),
+	_isSigned(false),
+	_sign(150),
+	_exec(150)
+{ }
 
-Form::Form(const std::string name, const int sign, const int exec) : _name(name), _isSigned(false), _sign(sign), _exec(exec) { }
+Form::Form(const std::string name, const int sign, const int exec) :
+	_name(name),
+	_isSigned(false),
+	_sign(sign),
+	_exec(exec)
+{ }
 
-Form::Form(const Form &other) : _name(other._name), _isSigned(other._isSigned), _sign(other._sign), _exec(other._exec) { }
+Form::Form(const Form &other) :
+	_name(other._name),
+	_isSigned(other._isSigned),
+	_sign(other._sign),
+	_exec(other._exec)
+{ }
 
 Form &Form::operator=(const Form &other)
 {

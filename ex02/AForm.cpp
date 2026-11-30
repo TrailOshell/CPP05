@@ -12,11 +12,26 @@
 
 #include "AForm.hpp"
 
-AForm::AForm() : _name("Default"), _isSigned(false), _sign(150), _exec(150) { }
+AForm::AForm() :
+	_name("Default"),
+	_isSigned(false),
+	_sign(150),
+	_exec(150)
+{ }
 
-AForm::AForm(const std::string name, const int sign, const int exec) : _name(name), _isSigned(false), _sign(sign), _exec(exec) { }
+AForm::AForm(const std::string name, const int sign, const int exec) :
+	_name(name),
+	_isSigned(false),
+	_sign(sign),
+	_exec(exec)
+{ }
 
-AForm::AForm(const AForm &other) : _name(other._name), _isSigned(other._isSigned), _sign(other._sign), _exec(other._exec) { }
+AForm::AForm(const AForm &other) :
+	_name(other._name),
+	_isSigned(other._isSigned),
+	_sign(other._sign),
+	_exec(other._exec)
+{ }
 
 AForm &AForm::operator=(const AForm &other)
 {
@@ -35,8 +50,8 @@ void AForm::beSigned(const Bureaucrat &bureau)
 }
 
 std::string	AForm::getName()			const { return (_name); }
-bool		AForm::getSigned()		const { return (_isSigned); }
-int			AForm::getGradeSign()	const { return (_sign); }
+bool		AForm::getSigned()			const { return (_isSigned); }
+int			AForm::getGradeSign()		const { return (_sign); }
 int			AForm::getGradeExecute()	const { return (_exec); }
 
 const char *AForm::GradeTooHighException::what() const throw()

@@ -13,9 +13,13 @@
 
 #include "Bureaucrat.hpp"
 
-Bureaucrat::Bureaucrat(): _name("default"), _grade(150) { }
+Bureaucrat::Bureaucrat():
+	_name("default"),
+	_grade(150)
+{ }
 
-Bureaucrat::Bureaucrat(const std::string name, int grade): _name(name)
+Bureaucrat::Bureaucrat(const std::string name, int grade):
+	_name(name)
 {
 	if (grade < 1)
 		throw GradeTooHighException();
@@ -25,7 +29,10 @@ Bureaucrat::Bureaucrat(const std::string name, int grade): _name(name)
 		_grade = grade;
 }
 
-Bureaucrat::Bureaucrat(const Bureaucrat &other): _name(other._name), _grade(other._grade) { }
+Bureaucrat::Bureaucrat(const Bureaucrat &other):
+	_name(other._name),
+	_grade(other._grade)
+{ }
 
 Bureaucrat &Bureaucrat::operator=(const Bureaucrat &other)
 {
