@@ -36,7 +36,7 @@ class Form
 		~Form();
 
 		std::string getName() const;
-		bool		getSigned() const;
+		bool		getIsSigned() const;
 		int			getGradeSign() const;
 		int			getGradeExecute() const;
 

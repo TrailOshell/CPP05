@@ -50,7 +50,7 @@ void Form::beSigned(const Bureaucrat &bureau)
 }
 
 std::string	Form::getName()			const { return (_name); }
-bool		Form::getSigned()		const { return (_isSigned); }
+bool		Form::getIsSigned()		const { return (_isSigned); }
 int			Form::getGradeSign()	const { return (_sign); }
 int			Form::getGradeExecute()	const { return (_exec); }
 
@@ -66,6 +66,6 @@ const char *Form::GradeTooLowException::what() const throw()
 
 std::ostream &operator<<(std::ostream &os,  Form const &form)
 {
-	os << PUR "Form Name: " << YLW << form.getName() << CYN " isSigned = " << WHT << form.getSigned() << CYN " SignGrade = " << WHT << form.getGradeSign() << CYN " ExecuteGrade = " << WHT << form.getGradeExecute() << std::endl;
+	os << PUR "Form Name: " << YLW << form.getName() << CYN " isSigned = " << WHT << form.getIsSigned() << CYN " SignGrade = " << WHT << form.getGradeSign() << CYN " ExecuteGrade = " << WHT << form.getGradeExecute() << std::endl;
 	return (os);
 }

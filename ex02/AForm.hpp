@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   AForm.hpp                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+        */
+/*   By: tsomchan <tsomchan@student.42bangkok.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/02 16:40:48 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/10/14 17:53:08 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/01 15:12:22 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,6 +27,7 @@ class AForm
 		bool				_isSigned;
 		const int 			_sign;
 		const int 			_exec;
+		virtual void	performAction() const = 0;
 	
 	public:
 		AForm();
@@ -36,10 +37,11 @@ class AForm
 		~AForm();
 
 		std::string getName() const;
-		bool		getSigned() const;
+		bool		getIsSigned() const;
 		int			getGradeSign() const;
 		int			getGradeExecute() const;
-
+		void		setIsSigned(bool is_signed);
+		void		execute(const Bureaucrat &executor) const;
 		void		beSigned(const Bureaucrat &bureau);
 		
 		class GradeTooHighException : public std::exception {
@@ -48,6 +50,12 @@ class AForm
 		};
 		
 		class GradeTooLowException : public std::exception {
+			public:
+				virtual const char *what() const throw();
+		};
+
+		class IsNotSignedException : public std::exception
+		{
 			public:
 				virtual const char *what() const throw();
 		};

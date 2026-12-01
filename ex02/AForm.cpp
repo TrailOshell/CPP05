@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   AForm.cpp                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+        */
+/*   By: tsomchan <tsomchan@student.42bangkok.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/02 16:59:45 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/10/14 17:53:08 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/01 15:12:33 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,9 +50,24 @@ void AForm::beSigned(const Bureaucrat &bureau)
 }
 
 std::string	AForm::getName()			const { return (_name); }
-bool		AForm::getSigned()			const { return (_isSigned); }
+bool		AForm::getIsSigned()			const { return (_isSigned); }
 int			AForm::getGradeSign()		const { return (_sign); }
 int			AForm::getGradeExecute()	const { return (_exec); }
+
+void AForm::setIsSigned(bool isSigned)
+{
+	_isSigned = isSigned;
+}
+
+void AForm::execute(const Bureaucrat &executor) const
+{
+	if (_isSigned == false)
+		throw IsNotSignedException();
+	if (_exec < executor.getGrade())
+		throw GradeTooLowException();
+
+	performAction();
+}
 
 const char *AForm::GradeTooHighException::what() const throw()
 {
@@ -64,8 +79,13 @@ const char *AForm::GradeTooLowException::what() const throw()
 	return ("Grade too low!");
 }
 
+const char *AForm::IsNotSignedException::what() const throw()
+{
+	return ("Form can not be executed, because it is not signed!");
+}
+
 std::ostream &operator<<(std::ostream &os,  AForm const &form)
 {
-	os << PUR "AForm Name: " << YLW << form.getName() << CYN " isSigned = " << WHT << form.getSigned() << CYN " SignGrade = " << WHT << form.getGradeSign() << CYN " ExecuteGrade = " << WHT << form.getGradeExecute() << std::endl;
+	os << PUR "AForm Name: " << YLW << form.getName() << CYN " isSigned = " << WHT << form.getIsSigned() << CYN " SignGrade = " << WHT << form.getGradeSign() << CYN " ExecuteGrade = " << WHT << form.getGradeExecute() << std::endl;
 	return (os);
 }
