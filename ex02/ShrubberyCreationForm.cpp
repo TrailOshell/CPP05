@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ShrubberyCreationForm.cpp                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+        */
+/*   By: tsomchan <tsomchan@student.42bangkok.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 17:16:14 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/10/14 17:16:14 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/03 02:42:46 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,18 +44,22 @@ void ShrubberyCreationForm::performAction() const
 
 	if (outFile)
 	{
-		outFile << "      /\\      \n";
-		outFile << "     /  \\     \n";
-		outFile << "    /    \\    \n";
-		outFile << "    /    \\    \n";
-		outFile << "   /      \\   \n";
-		outFile << "  /        \\  \n";
-		outFile << "   /      \\   \n";
-		outFile << "  /        \\  \n";
-		outFile << " /          \\ \n";
-		outFile << "/____________\\\n";
-		outFile << "      ||      \n";
-		outFile << "      ||      \n";
+		outFile << "⠀⠀⠀⢀⣴⣶⣦⣴⣿⢿⣿⣷⣤⣦⡀⠀⠀⠀⠀\n";
+		outFile << "⠀⠀⠸⣿⡟⠁⠉⠉⠈⠀⠀⠈⠉⣹⣿⣄⠀⠀⠀\n";
+		outFile << "⠀⣀⣴⣿⠶⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⣷⣦⠀\n";
+		outFile << "⠀⠙⣻⣧⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⡏⠀\n";
+		outFile << "⠀⣽⣿⣿⡥⡦⠀⠀⠀⠀⠀⠀⠀⠀⠀⢨⣿⡇⠀\n";
+		outFile << "⠀⠈⢿⣿⣿⣷⣜⡳⣮⢀⣄⣄⣰⣄⣰⣽⠏⠀⠀\n";
+		outFile << "⠀⠀⠀⠀⢿⡟⠿⣿⣿⢿⣿⡟⠉⠙⠋⠀⠀⠀⠀\n";
+		outFile << "⠀⠀⠀⠀⠀⠀⠀⣼⣿⡜⣥⡇⠀⠀⠀⠀⠀⠀⠀\n";
+		outFile << "⠀⣾⣿⣿⣿⡷⠃⢿⣿⣿⣧⡷⠀⠀⠀⠀⠀⠀⠀\n";
+		outFile << "⣴⣿⣉⢀⣿⣧⣄⢸⣿⢿⢏⣷⠀⠀⠀⠀⠀⠀⠀\n";
+		outFile << "⠀⠙⢿⠟⠉⠻⢿⣿⣯⣿⣿⣏⠀⣴⣿⣿⣿⣷⣄\n";
+		outFile << "⠀⠀⠀⠀⠀⠀⠀⢹⣿⣿⢿⣏⣠⣼⣷⡆⢮⣿⣾\n";
+		outFile << "⠀⠀⠀⠀⠀⠀⠀⢸⣿⣿⣿⣿⡿⠟⠉⠿⣿⠏⠀\n";
+		outFile << "⠀⠀⠀⠀⠀⠀⢀⣸⣿⣿⣿⣯⠀⠀⠀⠀⠀⠀⠀\n";
+		outFile << "⠀⠀⠀⠀⢈⣀⣾⣿⣿⣿⣿⣽⣧⣄⣈⠀⠀⠀⠀\n";
+		outFile << "⠀⠀⠀⠐⠿⠻⡟⠿⠻⡿⠿⠟⠻⡿⡿⠃⠀⠀⠀\n";
 
 		outFile.close();
 	}
