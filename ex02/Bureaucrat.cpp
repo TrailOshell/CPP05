@@ -6,7 +6,7 @@
 /*   By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/26 18:22:45 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/10/14 17:53:08 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/03 16:26:13 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -69,7 +69,7 @@ void		Bureaucrat::signForm(AForm &form)
 	}
 	catch (const std::exception& e)
 	{
-		std::cout << YLW << _name << CYN " couldn't sign " << YLW << form.getName() << CYN " because " << RED << e.what() << NCL << std::endl;
+		std::cout << YLW << _name << CYN " couldn't sign " << YLW << form.getName() << PUR " because " << RED << e.what() << NCL << std::endl;
 		return;
 	}
 	std::cout << YLW << _name << CYN " signed " << YLW << form.getName() << NCL << std::endl;
@@ -80,7 +80,7 @@ void Bureaucrat::executeForm(const AForm &form)
 	try
 	{
 		form.execute(*this);
-		std::cout << _name << " executed " << form.getName() << std::endl;
+		std::cout << YLW << _name << CYN " executed " << YLW << form.getName() << NCL << std::endl;
 	}
 	catch(const std::exception& e)
 	{
@@ -103,4 +103,52 @@ const char *Bureaucrat::GradeTooHighException::what() const throw()
 const char *Bureaucrat::GradeTooLowException::what() const throw()
 {
 	return (RED "Grade too low!" NCL);
+}
+
+std::string twoColors(std::string text, std::string c1, std::string c2)
+{
+	std::string str = "";
+
+	if (c1 == "")
+		c1 = CYN;
+	if (c2 == "")
+		c2 = CYN;
+
+	for (unsigned long i = 0; i <= text.length(); i++)
+	{
+		if (i % 2 == 0)
+			str += c1;
+		else
+			str += c2;
+		str += text[i];
+		str += NCL;
+	}
+
+	return (str);
+}
+
+std::string threeColors(std::string text, std::string c1, std::string c2, std::string c3)
+{
+	std::string str = "";
+
+	if (c1 == "")
+		c1 = CYN;
+	if (c2 == "")
+		c2 = CYN;
+	if (c3 == "")
+		c3 = CYN;
+
+	for (unsigned long i = 0; i <= text.length(); i++)
+	{
+		if (i % 3 == 0)
+			str += c1;
+		else if (i % 3 == 1)
+			str += c2;
+		else
+			str += c3;
+		str += text[i];
+		str += NCL;
+	}
+
+	return (str);
 }

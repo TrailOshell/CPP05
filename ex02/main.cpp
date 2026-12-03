@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.cpp                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: tsomchan <tsomchan@student.42bangkok.co    +#+  +:+       +#+        */
+/*   By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/26 19:11:16 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/12/01 15:11:01 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/03 14:40:19 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -60,18 +60,16 @@ int main(void)
 {
 	std::cout << PUR "=== " GRN"CPP05 " CYN"ex02" PUR "\t====== ==== === = = =" NCL << std::endl;
 
-	srand(time(NULL));
-
-	std::cout << "\033[33m" << std::endl << "Test ex02 ShrubberyCreationForm" << "\033[0m" << std::endl;
+	test_header("ShrubberyCreationForm");
 	Bureaucrat Mr_Shrubby("Mr_Shrubby", 130);
 	ShrubberyCreationForm Shrubby_form("Hello");
-	std::cout << std::endl;
 	std::cout << Shrubby_form;
 	Mr_Shrubby.signForm(Shrubby_form);
 	std::cout << Shrubby_form;
 	Mr_Shrubby.executeForm(Shrubby_form);
+	std::cout << std::endl;
 
-	std::cout << "\033[33m" << std::endl << "Test ex02 RobotomyRequestForm" << "\033[0m" << std::endl;
+	test_header("RobotomyRequestForm\t");
 	RobotomyRequestForm Robo_form("I am a robo form");
 	Bureaucrat Mr_Robo("Mr_Robo", 45);
 
@@ -80,8 +78,9 @@ int main(void)
 	Mr_Robo.executeForm(Robo_form);
 	Mr_Robo.executeForm(Robo_form);
 	Mr_Robo.executeForm(Robo_form);
+	std::cout << std::endl;
 
-	std::cout << "\033[33m" << std::endl << "Test ex02 PresidentialPardonForm" << "\033[0m" << std::endl;
+	test_header("PresidentialPardonForm");
 	PresidentialPardonForm President_form("I am a robo form");
 	Bureaucrat Mr_President("Mr_President", 5);
 
@@ -91,6 +90,7 @@ int main(void)
 	Mr_President.executeForm(President_form);
 	Mr_President.signForm(President_form);
 	Mr_President.executeForm(President_form);
+	std::cout << std::endl;
 	
 	return (0);
 }

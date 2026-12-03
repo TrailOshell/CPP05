@@ -6,7 +6,7 @@
 /*   By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/26 18:22:45 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/06/02 17:13:45 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/03 16:19:21 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -67,6 +67,9 @@ std::ostream &operator<<(std::ostream & os, Bureaucrat const &other);
 # define PUR		"\033[0;35m"
 # define CYN		"\033[0;36m"
 # define WHT		"\033[0;37m"
+
+std::string twoColors(std::string text, std::string c1, std::string c2);
+std::string threeColors(std::string text, std::string c1, std::string c2, std::string c3);
 
 using namespace std;
 

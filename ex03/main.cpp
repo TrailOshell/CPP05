@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.cpp                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: tsomchan <tsomchan@student.42bangkok.co    +#+  +:+       +#+        */
+/*   By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/26 19:11:16 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/12/01 17:06:02 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/03 15:52:45 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,65 @@
 #include "PresidentialPardonForm.hpp"
 #include "Intern.hpp"
 
+const Bureaucrat check_bureaucrat(std::string name, int grade)
+{
+	std::cout << BLU << "Bureaucrat: " << CYN << "name = " << YLW << name << CYN << ", grade = " << YLW << grade << NCL << std::endl;
+	try
+	{
+		Bureaucrat b(name, grade);
+		std::cout << b;
+		return (b);
+	}
+	catch(const std::exception &e)
+	{
+		std::cerr << YLW << "Exception caught: " << e.what() << std::endl;
+		return Bureaucrat(name, 150);
+	}
+}
+
+const Bureaucrat check_bureaucrat(Bureaucrat b)
+{
+	return check_bureaucrat(b.getName(), b.getGrade());
+}
+
+void	increment_test(std::string name, int grade)
+{
+	Bureaucrat b = check_bureaucrat(name, grade);
+	try
+	{
+		std::cout << CYN << "Proceeding to " << GRN << "increment" << CYN << " the grade." NCL << std::endl;
+		b.incrementGrade();
+		std::cout << b;
+	}
+	catch(const std::exception &e) {
+		std::cerr << YLW << "Exception caught: " << e.what() << std::endl;
+	}
+}
+
+void	increment_test(Bureaucrat b)
+{
+	increment_test(b.getName(), b.getGrade());
+}
+
+void	decrement_test(std::string name, int grade)
+{
+	Bureaucrat b = check_bureaucrat(name, grade);
+	try
+	{
+		std::cout << CYN << "Proceeding to " << YLW << "decrement" << CYN << " the grade." NCL << std::endl;
+		b.decrementGrade();
+		std::cout << b;
+	}
+	catch(const std::exception &e) {
+		std::cerr << YLW << "Exception caught: " << e.what() << std::endl;
+	}
+}
+
+void	decrement_test(Bureaucrat b)
+{
+	decrement_test(b.getName(), b.getGrade());
+}
+
 void	test_header(std::string text)
 {
 	std::cout << GRN << "=== " << CYN << text  << GRN "\t==================================================== == = =" << NCL << std::endl;
@@ -26,118 +85,70 @@ int main(void)
 {
 	std::cout << PUR "=== " GRN"CPP05 " CYN"ex03" PUR "\t====== ==== === = = =" NCL << std::endl;
 
-	std::cout << "\033[33m" << std::endl << "Test too high and too low creation" << "\033[0m" << std::endl;
-	try
+	if (DEBUG_MODE != 0)
 	{
-		Bureaucrat Sleeper1("Bernd", 1500);
+		test_header("Test too high and too low creation");
+		check_bureaucrat("Bernd", 1500);
+		check_bureaucrat("Olaf", -10);
+		std::cout << std::endl;
+
+		test_header("Test increasing");
+		Bureaucrat bob("Bob", 2);
+		increment_test(bob);
+		increment_test(bob);
+		std::cout << std::endl;
+
+		test_header("Test decreasing");
+		Bureaucrat tim("Tim", 149);
+		decrement_test(tim);
+		decrement_test(tim);
+		std::cout << std::endl;
+
+		test_header("Test ex02 ShrubberyCreationForm");
+		Bureaucrat Mr_Shrubby("Mr_Shrubby", 130);
+		ShrubberyCreationForm Shrubby_form("Hello");
+		std::cout << std::endl;
+		std::cout << Shrubby_form;
+		Mr_Shrubby.signForm(Shrubby_form);
+		std::cout << Shrubby_form;
+		Mr_Shrubby.executeForm(Shrubby_form);
+		std::cout << std::endl;
+
+		test_header("Test ex02 RobotomyRequestForm");
+		RobotomyRequestForm Robo_form("I am a robo form");
+		Bureaucrat Mr_Robo("Mr_Robo", 45);
+
+		Mr_Robo.executeForm(Robo_form);
+		Mr_Robo.signForm(Robo_form);
+		Mr_Robo.executeForm(Robo_form);
+		Mr_Robo.executeForm(Robo_form);
+		Mr_Robo.executeForm(Robo_form);
+		std::cout << std::endl;
+
+		test_header("Test ex02 PresidentialPardonForm");
+		PresidentialPardonForm President_form("I am a robo form");
+		Bureaucrat Mr_President("Mr_President", 5);
+
+		Mr_Robo.executeForm(President_form);
+		Mr_Robo.signForm(President_form);
+
+		Mr_President.executeForm(President_form);
+		Mr_President.signForm(President_form);
+		Mr_President.executeForm(President_form);
+		std::cout << std::endl;
 	}
-	catch(const std::exception &e)
-	{
-		std::cerr << "Exception caught: " << e.what() << std::endl;
-	}
 
-	try
-	{
-		Bureaucrat Sleeper2("Olaf", -10);
-	}
-	catch(const std::exception &e)
-	{
-		std::cerr << "Exception caught: " << e.what() << std::endl;
-	}
-
-	std::cout << "\033[33m" << std::endl << "Test increasing" << "\033[0m" << std::endl;
-	Bureaucrat bob("Bob", 2);
-	std::cout << bob;
-	try
-	{
-		bob.incrementGrade();
-	}
-	catch(const std::exception& e)
-	{
-		std::cerr << "Exception caught: " << e.what() << std::endl;
-	}
-	std::cout << bob;
-	
-	try
-	{
-	bob.incrementGrade();
-	}
-	catch(const std::exception& e)
-	{
-	std::cerr << "Exception caught: " << e.what() << std::endl;
-	}
-	std::cout << bob;
-
-
-
-	std::cout << "\033[33m" << std::endl << "Test decreasing" << "\033[0m" << std::endl;
-	Bureaucrat tim("Tim", 149);
-	std::cout << tim;
-	try
-	{
-		tim.decrementGrade();
-	}
-	catch(const std::exception& e)
-	{
-		std::cerr << "Exception caught: " << e.what() << std::endl;
-	}
-	std::cout << tim;
-	
-	try
-	{
-	tim.decrementGrade();
-	}
-	catch(const std::exception& e)
-	{
-	std::cerr << "Exception caught: " << e.what() << std::endl;
-	}
-	std::cout << tim;
-
-
-
-	std::cout << "\033[33m" << std::endl << "Test ex02" << "\033[0m" << std::endl;
-
-	std::cout << "\033[33m" << std::endl << "Test ex02 ShrubberyCreationForm" << "\033[0m" << std::endl;
-	Bureaucrat Mr_Shrubby("Mr_Shrubby", 130);
-	ShrubberyCreationForm Shrubby_form("Hello");
-	std::cout << std::endl;
-	std::cout << Shrubby_form;
-	Mr_Shrubby.signForm(Shrubby_form);
-	std::cout << Shrubby_form;
-	Mr_Shrubby.executeForm(Shrubby_form);
-
-	std::cout << "\033[33m" << std::endl << "Test ex02 RobotomyRequestForm" << "\033[0m" << std::endl;
-	RobotomyRequestForm Robo_form("I am a robo form");
-	Bureaucrat Mr_Robo("Mr_Robo", 45);
-
-	Mr_Robo.executeForm(Robo_form);
-	Mr_Robo.signForm(Robo_form);
-	Mr_Robo.executeForm(Robo_form);
-	Mr_Robo.executeForm(Robo_form);
-	Mr_Robo.executeForm(Robo_form);
-
-	std::cout << "\033[33m" << std::endl << "Test ex02 PresidentialPardonForm" << "\033[0m" << std::endl;
-	PresidentialPardonForm President_form("I am a robo form");
-	Bureaucrat Mr_President("Mr_President", 5);
-
-	Mr_Robo.executeForm(President_form);
-	Mr_Robo.signForm(President_form);
-
-	Mr_President.executeForm(President_form);
-	Mr_President.signForm(President_form);
-	Mr_President.executeForm(President_form);
-	
-
-	std::cout << "\033[33m" << std::endl << "Test ex03 Intern" << "\033[0m" << std::endl;
+	test_header("Test ex03 Intern RobotomyRequestForm");
 
 	Intern Jr_Intern;
 	AForm *robo_intern;
 
-	robo_intern = Jr_Intern.makeForm("DoYouKnowMe", "Hmmmm");
-	robo_intern = Jr_Intern.makeForm("RobotomyRequestForm", "World");
+	robo_intern = Jr_Intern.makeForm("Undefined Identity", "Suspicious Source");
+	robo_intern = Jr_Intern.makeForm("RobotomyRequestForm", "Human Resource Department");
 
 	std::cout << robo_intern->getName() << std::endl;
 	delete robo_intern;
+	std::cout << std::endl;
 
 	return (0);
 }

@@ -6,7 +6,7 @@
 /*   By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/02 16:59:45 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/06/02 17:45:49 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/03 14:53:34 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -66,6 +66,6 @@ const char *Form::GradeTooLowException::what() const throw()
 
 std::ostream &operator<<(std::ostream &os,  Form const &form)
 {
-	os << PUR "Form Name: " << YLW << form.getName() << CYN " isSigned = " << WHT << form.getIsSigned() << CYN " SignGrade = " << WHT << form.getGradeSign() << CYN " ExecuteGrade = " << WHT << form.getGradeExecute() << std::endl;
+	os << PUR "Form Name: " << YLW << form.getName() << CYN " isSigned = " << WHT << form.getIsSigned() << CYN " SignGrade = " << WHT << form.getGradeSign() << CYN " ExecuteGrade = " << WHT << form.getGradeExecute() << NCL << std::endl;
 	return (os);
 }

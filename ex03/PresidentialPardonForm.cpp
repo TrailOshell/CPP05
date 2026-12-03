@@ -6,7 +6,7 @@
 /*   By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 17:16:10 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/10/14 17:16:12 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/03 16:14:58 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,11 +36,9 @@ PresidentialPardonForm &PresidentialPardonForm::operator=(const PresidentialPard
 	return (*this);
 }
 
-
 PresidentialPardonForm::~PresidentialPardonForm() { }
-
 
 void PresidentialPardonForm::performAction() const
 {
-	std::cout << getName() << " has been pardoned by Zaphod Beeblebrox" << std::endl;		
+	std::cout << YLW << getName() << CYN " has been pardoned by " << twoColors("Zaphod Beeblebrox", YLW, RED) << NCL << std::endl;
 }
