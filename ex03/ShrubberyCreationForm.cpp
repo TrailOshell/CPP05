@@ -6,7 +6,7 @@
 /*   By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 17:16:14 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/10/14 17:16:14 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/03 14:27:07 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,18 +44,22 @@ void ShrubberyCreationForm::performAction() const
 
 	if (outFile)
 	{
-		outFile << "      /\\      \n";
-		outFile << "     /  \\     \n";
-		outFile << "    /    \\    \n";
-		outFile << "    /    \\    \n";
-		outFile << "   /      \\   \n";
-		outFile << "  /        \\  \n";
-		outFile << "   /      \\   \n";
-		outFile << "  /        \\  \n";
-		outFile << " /          \\ \n";
-		outFile << "/____________\\\n";
-		outFile << "      ||      \n";
-		outFile << "      ||      \n";
+		outFile << "⠀⠀⠀⢀⣴⣶⣦⣴⣿⢿⣿⣷⣤⣦⡀⠀⠀⠀⠀\n";
+		outFile << "⠀⠀⠸⣿⡟⠁⠉⠉⠈⠀⠀⠈⠉⣹⣿⣄⠀⠀⠀\n";
+		outFile << "⠀⣀⣴⣿⠶⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⣷⣦⠀\n";
+		outFile << "⠀⠙⣻⣧⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⡏⠀\n";
+		outFile << "⠀⣽⣿⣿⡥⡦⠀⠀⠀⠀⠀⠀⠀⠀⠀⢨⣿⡇⠀\n";
+		outFile << "⠀⠈⢿⣿⣿⣷⣜⡳⣮⢀⣄⣄⣰⣄⣰⣽⠏⠀⠀\n";
+		outFile << "⠀⠀⠀⠀⢿⡟⠿⣿⣿⢿⣿⡟⠉⠙⠋⠀⠀⠀⠀\n";
+		outFile << "⠀⠀⠀⠀⠀⠀⠀⣼⣿⡜⣥⡇⠀⠀⠀⠀⠀⠀⠀\n";
+		outFile << "⠀⣾⣿⣿⣿⡷⠃⢿⣿⣿⣧⡷⠀⠀⠀⠀⠀⠀⠀\n";
+		outFile << "⣴⣿⣉⢀⣿⣧⣄⢸⣿⢿⢏⣷⠀⠀⠀⠀⠀⠀⠀\n";
+		outFile << "⠀⠙⢿⠟⠉⠻⢿⣿⣯⣿⣿⣏⠀⣴⣿⣿⣿⣷⣄\n";
+		outFile << "⠀⠀⠀⠀⠀⠀⠀⢹⣿⣿⢿⣏⣠⣼⣷⡆⢮⣿⣾\n";
+		outFile << "⠀⠀⠀⠀⠀⠀⠀⢸⣿⣿⣿⣿⡿⠟⠉⠿⣿⠏⠀\n";
+		outFile << "⠀⠀⠀⠀⠀⠀⢀⣸⣿⣿⣿⣯⠀⠀⠀⠀⠀⠀⠀\n";
+		outFile << "⠀⠀⠀⠀⢈⣀⣾⣿⣿⣿⣿⣽⣧⣄⣈⠀⠀⠀⠀\n";
+		outFile << "⠀⠀⠀⠐⠿⠻⡟⠿⠻⡿⠿⠟⠻⡿⡿⠃⠀⠀⠀\n";
 
 		outFile.close();
 	}
