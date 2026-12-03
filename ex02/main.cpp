@@ -6,7 +6,7 @@
 /*   By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/26 19:11:16 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/12/03 14:40:19 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/03 16:37:59 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,41 +15,6 @@
 #include "ShrubberyCreationForm.hpp"
 #include "RobotomyRequestForm.hpp"
 #include "PresidentialPardonForm.hpp"
-
-const Bureaucrat check_bureaucrat(std::string name, int grade)
-{
-	try
-	{
-		Bureaucrat b(name, grade);
-		std::cout << b;
-		return (b);
-	}
-	catch(const std::exception &e)
-	{
-		std::cerr << YLW << "Exception caught: " << e.what() << std::endl;
-		return Bureaucrat(name, 150);
-	}
-}
-
-const Bureaucrat check_bureaucrat(Bureaucrat b)
-{
-	return check_bureaucrat(b.getName(), b.getGrade());
-}
-
-// void	sign_form_test(AForm form, Bureaucrat b)
-// {
-// 	check_bureaucrat(b);
-// 	b.signForm(form);
-// 	std::cout << form;
-
-// 	//std::cout << std::endl;
-// }
-
-// void	sign_form_test(AForm form, std::string b_name, int b_grade)
-// {
-// 	Bureaucrat b(b_name, b_grade);
-// 	sign_form_test(form, b);
-// }
 
 void	test_header(std::string text)
 {
