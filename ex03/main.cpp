@@ -6,7 +6,7 @@
 /*   By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/26 19:11:16 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/12/03 17:13:13 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/03 17:22:00 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,7 +35,7 @@ int main(void)
 {
 	std::cout << PUR "=== " GRN"CPP05 " CYN"ex03" PUR "\t====== ==== === = = =" NCL << std::endl;
 
-	test_header("Test ex03 Intern PresidentialPardonForm");
+	test_header("Intern PresidentialPardonForm");
 	Intern Law_Intern;
 	AForm *pred_intern = NULL;
 	
@@ -48,7 +48,7 @@ int main(void)
 	delete pred_intern;
 	std::cout << std::endl;
 	
-	test_header("Test ex03 Intern RobotomyRequestForm");
+	test_header("Intern RobotomyRequestForm");
 
 	Intern Tech_Intern;
 	AForm *robo_intern;
@@ -61,7 +61,7 @@ int main(void)
 	delete robo_intern;
 	std::cout << std::endl;
 
-	test_header("Test ex03 Intern RobotomyRequestForm");
+	test_header("Intern RobotomyRequestForm");
 
 	Intern Bota_Intern;
 	AForm *shrub_intern;
