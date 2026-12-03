@@ -6,7 +6,7 @@
 /*   By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/02 16:59:45 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/12/03 17:19:37 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/03 17:59:00 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,7 +50,7 @@ void AForm::beSigned(const Bureaucrat &bureau)
 }
 
 std::string	AForm::getName()			const { return (_name); }
-bool		AForm::getIsSigned()			const { return (_isSigned); }
+bool		AForm::getIsSigned()		const { return (_isSigned); }
 int			AForm::getGradeSign()		const { return (_sign); }
 int			AForm::getGradeExecute()	const { return (_exec); }
 

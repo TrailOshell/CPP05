@@ -6,7 +6,7 @@
 /*   By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/26 19:11:16 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/12/03 16:37:59 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/03 18:18:38 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,6 +15,18 @@
 #include "ShrubberyCreationForm.hpp"
 #include "RobotomyRequestForm.hpp"
 #include "PresidentialPardonForm.hpp"
+
+const Bureaucrat check_bureaucrat(std::string name, int grade)
+{
+	std::cout << BLU << "Bureaucrat: " << CYN << "name = " << YLW << name << CYN << ", grade = " << YLW << grade << NCL << std::endl;
+	Bureaucrat b(name, grade);
+	return (b);
+}
+
+const Bureaucrat check_bureaucrat(Bureaucrat b)
+{
+	return check_bureaucrat(b.getName(), b.getGrade());
+}
 
 void	test_header(std::string text)
 {
@@ -26,35 +38,56 @@ int main(void)
 	std::cout << PUR "=== " GRN"CPP05 " CYN"ex02" PUR "\t====== ==== === = = =" NCL << std::endl;
 
 	test_header("ShrubberyCreationForm");
-	Bureaucrat Mr_Shrubby("Mr_Shrubby", 130);
-	ShrubberyCreationForm Shrubby_form("Hello");
-	std::cout << Shrubby_form;
-	Mr_Shrubby.signForm(Shrubby_form);
-	std::cout << Shrubby_form;
-	Mr_Shrubby.executeForm(Shrubby_form);
+	Bureaucrat shrubbycrat("Shrubbycrat of the Bureaucrat", 130);
+	ShrubberyCreationForm shrubby_form("Terra");
+	check_bureaucrat(shrubbycrat);
+	std::cout << shrubby_form;
+	std::cout << std::endl;
+	
+	shrubbycrat.executeForm(shrubby_form);
+	std::cout << std::endl;
+	
+	shrubbycrat.signForm(shrubby_form);
+	std::cout << shrubby_form;
+	std::cout << std::endl;
+	
+	shrubbycrat.executeForm(shrubby_form);
 	std::cout << std::endl;
 
 	test_header("RobotomyRequestForm\t");
-	RobotomyRequestForm Robo_form("I am a robo form");
-	Bureaucrat Mr_Robo("Mr_Robo", 45);
+	Bureaucrat robocrat("Robocrat of the Bureaucrat", 45);
+	RobotomyRequestForm robo_form("beep boop I defined as a robo form");
+	check_bureaucrat(robocrat);
+	std::cout << robo_form;
+	std::cout << std::endl;
 
-	Mr_Robo.executeForm(Robo_form);
-	Mr_Robo.signForm(Robo_form);
-	Mr_Robo.executeForm(Robo_form);
-	Mr_Robo.executeForm(Robo_form);
-	Mr_Robo.executeForm(Robo_form);
+	robocrat.executeForm(robo_form);
+	std::cout << std::endl;
+	
+	robocrat.signForm(robo_form);
+	std::cout << robo_form;
+	std::cout << std::endl;
+	
+	robocrat.executeForm(robo_form);
+	robocrat.executeForm(robo_form);
+	robocrat.executeForm(robo_form);
 	std::cout << std::endl;
 
 	test_header("PresidentialPardonForm");
-	PresidentialPardonForm President_form("I am a robo form");
-	Bureaucrat Mr_President("Mr_President", 5);
+	Bureaucrat presidentcrat("Presidentcrat of the Bureaucrat", 5);
+	PresidentialPardonForm president_form("I am the president");
+	check_bureaucrat(presidentcrat);
+	std::cout << president_form;
+	std::cout << std::endl;
 
-	Mr_Robo.executeForm(President_form);
-	Mr_Robo.signForm(President_form);
-
-	Mr_President.executeForm(President_form);
-	Mr_President.signForm(President_form);
-	Mr_President.executeForm(President_form);
+	presidentcrat.executeForm(president_form);
+	std::cout << std::endl;
+	
+	presidentcrat.signForm(president_form);
+	std::cout << president_form;
+	std::cout << std::endl;
+	
+	presidentcrat.executeForm(president_form);
 	std::cout << std::endl;
 	
 	return (0);

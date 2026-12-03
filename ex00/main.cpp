@@ -6,13 +6,13 @@
 /*   By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/26 19:11:16 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/10/14 16:54:27 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/03 17:41:23 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "Bureaucrat.hpp"
 
-const Bureaucrat test(std::string name, int grade)
+const Bureaucrat check_bureaucrat(std::string name, int grade)
 {
 	std::cout << BLU << "Bureaucrat: " << CYN << "name = " << YLW << name << CYN << ", grade = " << YLW << grade << NCL << std::endl;
 	try
@@ -30,7 +30,7 @@ const Bureaucrat test(std::string name, int grade)
 
 void	increment_test(std::string name, int grade)
 {
-	Bureaucrat b = test(name, grade);
+	Bureaucrat b = check_bureaucrat(name, grade);
 	try
 	{
 		std::cout << CYN << "Proceeding to " << GRN << "increment" << CYN << " the grade." NCL << std::endl;
@@ -44,7 +44,7 @@ void	increment_test(std::string name, int grade)
 
 void	decrement_test(std::string name, int grade)
 {
-	Bureaucrat b = test(name, grade);
+	Bureaucrat b = check_bureaucrat(name, grade);
 	try
 	{
 		std::cout << CYN << "Proceeding to " << YLW << "decrement" << CYN << " the grade." NCL << std::endl;
@@ -66,9 +66,9 @@ int main(void)
 	std::cout << PUR "=== " GRN"CPP05 " CYN"ex00" PUR " ====== ==== === = = =" NCL << std::endl;
 
 	test_header("test");
-	test("a", -1);
-	test("b", 151);
-	test("c", 42);
+	check_bureaucrat("a", -1);
+	check_bureaucrat("b", 151);
+	check_bureaucrat("c", 42);
 	std::cout << std::endl;
 
 	test_header("increment_test");
