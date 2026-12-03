@@ -6,7 +6,7 @@
 /*   By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 17:16:16 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/12/03 16:31:34 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/03 16:35:50 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,7 +46,7 @@ void RobotomyRequestForm::performAction() const
 	random_number = rand() % 2;
 
 	if (random_number == 1)
-		std::cout << threeColors("Beeep Be Be Beeeee Beeeeeeeep. ", GRN, YLW, RED) << YLW << getName() << CYN " has been robotomized" GRN " successfully!" NCL << std::endl; 		
+		std::cout << threeColors("BEEEP BEEP BEEEEEEEEP ", GRN, YLW, RED) << YLW << getName() << CYN " has been robotomized" GRN " successfully!" NCL << std::endl; 		
 	else
 		throw RobotizationFailed();
 }
