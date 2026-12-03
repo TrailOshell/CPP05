@@ -6,7 +6,7 @@
 /*   By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/26 19:11:16 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/12/03 18:18:38 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/03 18:20:43 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,6 +40,7 @@ int main(void)
 	test_header("ShrubberyCreationForm");
 	Bureaucrat shrubbycrat("Shrubbycrat of the Bureaucrat", 130);
 	ShrubberyCreationForm shrubby_form("Terra");
+
 	check_bureaucrat(shrubbycrat);
 	std::cout << shrubby_form;
 	std::cout << std::endl;
@@ -54,9 +55,10 @@ int main(void)
 	shrubbycrat.executeForm(shrubby_form);
 	std::cout << std::endl;
 
-	test_header("RobotomyRequestForm\t");
+	test_header("RobotomyRequestForm");
 	Bureaucrat robocrat("Robocrat of the Bureaucrat", 45);
 	RobotomyRequestForm robo_form("beep boop I defined as a robo form");
+
 	check_bureaucrat(robocrat);
 	std::cout << robo_form;
 	std::cout << std::endl;
@@ -76,6 +78,7 @@ int main(void)
 	test_header("PresidentialPardonForm");
 	Bureaucrat presidentcrat("Presidentcrat of the Bureaucrat", 5);
 	PresidentialPardonForm president_form("I am the president");
+
 	check_bureaucrat(presidentcrat);
 	std::cout << president_form;
 	std::cout << std::endl;
