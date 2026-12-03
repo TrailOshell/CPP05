@@ -6,7 +6,7 @@
 /*   By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/26 19:11:16 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/12/03 18:20:43 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/03 18:33:48 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,6 +36,8 @@ void	test_header(std::string text)
 int main(void)
 {
 	std::cout << PUR "=== " GRN"CPP05 " CYN"ex02" PUR "\t====== ==== === = = =" NCL << std::endl;
+
+	srand(time(NULL));
 
 	test_header("ShrubberyCreationForm");
 	Bureaucrat shrubbycrat("Shrubbycrat of the Bureaucrat", 130);
