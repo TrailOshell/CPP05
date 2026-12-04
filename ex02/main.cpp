@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.cpp                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+        */
+/*   By: tsomchan <tsomchan@student.42bangkok.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/26 19:11:16 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/12/03 18:33:48 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/04 17:53:03 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,7 +40,7 @@ int main(void)
 	srand(time(NULL));
 
 	test_header("ShrubberyCreationForm");
-	Bureaucrat shrubbycrat("Shrubbycrat of the Bureaucrat", 130);
+	Bureaucrat shrubbycrat("Shrubbycrat of the bureaucracy", 130);
 	ShrubberyCreationForm shrubby_form("Terra");
 
 	check_bureaucrat(shrubbycrat);
@@ -58,7 +58,7 @@ int main(void)
 	std::cout << std::endl;
 
 	test_header("RobotomyRequestForm");
-	Bureaucrat robocrat("Robocrat of the Bureaucrat", 45);
+	Bureaucrat robocrat("Robocrat of the bureaucracy", 45);
 	RobotomyRequestForm robo_form("beep boop I defined as a robo form");
 
 	check_bureaucrat(robocrat);
@@ -78,7 +78,7 @@ int main(void)
 	std::cout << std::endl;
 
 	test_header("PresidentialPardonForm");
-	Bureaucrat presidentcrat("Presidentcrat of the Bureaucrat", 5);
+	Bureaucrat presidentcrat("Presidentcrat of the bureaucracy", 5);
 	PresidentialPardonForm president_form("I am the president");
 
 	check_bureaucrat(presidentcrat);
