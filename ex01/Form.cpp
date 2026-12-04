@@ -6,7 +6,7 @@
 /*   By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/02 16:59:45 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/12/03 17:11:21 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/04 20:07:05 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -56,12 +56,12 @@ int			Form::getGradeExecute()	const { return (_exec); }
 
 const char *Form::GradeTooHighException::what() const throw()
 {
-	return ("Grade too high!");
+	return (RED "Grade too high!" NCL);
 }
 
 const char *Form::GradeTooLowException::what() const throw()
 {
-	return ("Grade too low!");
+	return (RED "Grade too low!" NCL);
 }
 
 std::ostream &operator<<(std::ostream &os,  Form const &form)
