@@ -6,7 +6,7 @@
 #    By: tsomchan <tsomchan@student.42bangkok.co    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/10/14 15:30:28 by tsomchan          #+#    #+#              #
-#    Updated: 2026/12/04 12:36:59 by tsomchan         ###   ########.fr        #
+#    Updated: 2026/12/04 18:28:19 by tsomchan         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -58,3 +58,9 @@ fclean:
 	make fclean -C ex02/
 	make fclean -C ex03/
 	rm -f $(SHRUB)
+
+val:
+	make val -C ex00/
+	make val -C ex01/
+	make val -C ex02/
+	make val -C ex03/
