@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   Bureaucrat.hpp                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+        */
+/*   By: tsomchan <tsomchan@student.42bangkok.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/26 18:22:45 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/12/03 16:19:15 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/04 18:41:02 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -64,7 +64,5 @@ std::ostream &operator<<(std::ostream & os, Bureaucrat const &other);
 
 std::string twoColors(std::string text, std::string c1, std::string c2);
 std::string threeColors(std::string text, std::string c1, std::string c2, std::string c3);
-
-using namespace std;
 
 #endif
