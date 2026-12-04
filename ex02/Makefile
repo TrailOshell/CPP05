@@ -6,7 +6,7 @@
 #    By: tsomchan <tsomchan@student.42bangkok.co    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/03/26 18:22:49 by tsomchan          #+#    #+#              #
-#    Updated: 2026/12/04 12:27:37 by tsomchan         ###   ########.fr        #
+#    Updated: 2026/12/04 12:36:48 by tsomchan         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -49,6 +49,7 @@ clean:
 
 fclean: clean
 	rm -f $(NAME)
+	rm -f $(SHRUB)
 
 re: fclean all
 

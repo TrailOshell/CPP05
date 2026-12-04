@@ -6,7 +6,7 @@
 #    By: tsomchan <tsomchan@student.42bangkok.co    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/10/14 15:30:28 by tsomchan          #+#    #+#              #
-#    Updated: 2026/12/04 12:28:10 by tsomchan         ###   ########.fr        #
+#    Updated: 2026/12/04 12:36:59 by tsomchan         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -45,3 +45,16 @@ all: 0 1 2 3
 03d:
 	make d -C ex03/
 	ex03/d_bureaucrat
+
+clean:
+	make clean -C ex00/
+	make clean -C ex01/
+	make clean -C ex02/
+	make clean -C ex03/
+
+fclean:
+	make fclean -C ex00/
+	make fclean -C ex01/
+	make fclean -C ex02/
+	make fclean -C ex03/
+	rm -f $(SHRUB)
