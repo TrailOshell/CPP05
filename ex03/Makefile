@@ -3,15 +3,15 @@
 #                                                         :::      ::::::::    #
 #    Makefile                                           :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
-#    By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+         #
+#    By: tsomchan <tsomchan@student.42bangkok.co    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/03/26 18:22:49 by tsomchan          #+#    #+#              #
-#    Updated: 2026/12/03 16:32:00 by tsomchan         ###   ########.fr        #
+#    Updated: 2026/12/04 18:20:29 by tsomchan         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
 C++ 		= c++
-C++FLAGS	= -std=c++98 -Wall -Wextra -Werror -std=c++98
+C++FLAGS	= -std=c++98 -Wall -Wextra -Werror
 
 DEBUG_FLAGS	= -D DEBUG_MODE=1
 
