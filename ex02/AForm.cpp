@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   AForm.cpp                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: tsomchan <tsomchan@student.42bangkok.co    +#+  +:+       +#+        */
+/*   By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/02 16:59:45 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/12/04 19:21:39 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/04 20:06:00 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -76,12 +76,12 @@ void AForm::execute(const Bureaucrat &executor) const
 
 const char *AForm::GradeTooHighException::what() const throw()
 {
-	return (RED "grade too high!" NCL);
+	return (RED "Grade too high!" NCL);
 }
 
 const char *AForm::GradeTooLowException::what() const throw()
 {
-	return (RED "grade too low!" NCL);
+	return (RED "Grade too low!" NCL);
 }
 
 const char *AForm::IsNotSignedException::what() const throw()
