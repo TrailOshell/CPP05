@@ -6,7 +6,7 @@
 /*   By: tsomchan <tsomchan@student.42bangkok.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 15:10:50 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/12/01 17:03:35 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/04 18:30:33 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,13 +25,11 @@ class Intern
 	private:
 
 	public:
-		// Constructors
 		Intern();
 		Intern(const Intern &other);
 		Intern &operator=(const Intern &other);
 		~Intern();
 
-		// Member functions
 		AForm	*makeForm(const std::string form_name, const std::string form_target) ;
 };
 

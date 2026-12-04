@@ -6,7 +6,7 @@
 /*   By: tsomchan <tsomchan@student.42bangkok.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/26 19:11:16 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/12/04 18:13:03 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/04 18:32:10 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,9 +20,9 @@
 const AForm &checkForm(AForm *a, std::string test)
 {
 	if (a != NULL)
-		std::cout << GRN "Created form: " << CYN << a->getName() << std::endl;
+		std::cout << GRN "Created form: " << CYN << a->getName() << NCL << std::endl;
 	else if (a == NULL)
-		std::cout << RED "Invalid form: " << CYN << test << std::endl;
+		std::cout << RED "Invalid form: " << CYN << test << NCL << std::endl;
 	return (*a);
 }
 
