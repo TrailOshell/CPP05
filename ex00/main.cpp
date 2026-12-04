@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.cpp                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+        */
+/*   By: tsomchan <tsomchan@student.42bangkok.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/26 19:11:16 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/12/03 18:40:27 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/04 18:01:53 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -66,6 +66,7 @@ int main(void)
 	std::cout << PUR "=== " GRN"CPP05 " CYN"ex00" PUR " ====== ==== === = = =" NCL << std::endl;
 
 	test_header("test");
+
 	check_bureaucrat("a", -1);
 	std::cout << std::endl;
 	check_bureaucrat("b", 151);
@@ -74,12 +75,14 @@ int main(void)
 	std::cout << std::endl;
 
 	test_header("increment_test");
+
 	increment_test("d", 2);
 	std::cout << std::endl;
 	increment_test("e", 1);
 	std::cout << std::endl;
 	
 	test_header("decrement_test");
+
 	decrement_test("f", 149);
 	std::cout << std::endl;
 	decrement_test("g", 150);

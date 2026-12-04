@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   AForm.cpp                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+        */
+/*   By: tsomchan <tsomchan@student.42bangkok.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/02 16:59:45 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/12/03 17:59:00 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/04 18:11:14 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -81,7 +81,7 @@ const char *AForm::GradeTooLowException::what() const throw()
 
 const char *AForm::IsNotSignedException::what() const throw()
 {
-	return (RED "Form can't be executed, " PUR "because " RED " it isn't signed!");
+	return (RED "Form can't be executed " PUR "because " RED " it isn't signed!");
 }
 
 std::ostream &operator<<(std::ostream &os,  AForm const &form)

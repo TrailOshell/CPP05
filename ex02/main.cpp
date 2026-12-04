@@ -6,7 +6,7 @@
 /*   By: tsomchan <tsomchan@student.42bangkok.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/26 19:11:16 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/12/04 17:53:03 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/04 18:14:58 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,14 +46,11 @@ int main(void)
 	check_bureaucrat(shrubbycrat);
 	std::cout << shrubby_form;
 	std::cout << std::endl;
-	
 	shrubbycrat.executeForm(shrubby_form);
 	std::cout << std::endl;
-	
 	shrubbycrat.signForm(shrubby_form);
 	std::cout << shrubby_form;
 	std::cout << std::endl;
-	
 	shrubbycrat.executeForm(shrubby_form);
 	std::cout << std::endl;
 
@@ -64,14 +61,12 @@ int main(void)
 	check_bureaucrat(robocrat);
 	std::cout << robo_form;
 	std::cout << std::endl;
-
 	robocrat.executeForm(robo_form);
 	std::cout << std::endl;
-	
 	robocrat.signForm(robo_form);
 	std::cout << robo_form;
 	std::cout << std::endl;
-	
+	std::cout << PUR "Testing " YLW "50\% chance " GRN "success rate." << std::endl;
 	robocrat.executeForm(robo_form);
 	robocrat.executeForm(robo_form);
 	robocrat.executeForm(robo_form);
@@ -84,14 +79,11 @@ int main(void)
 	check_bureaucrat(presidentcrat);
 	std::cout << president_form;
 	std::cout << std::endl;
-
 	presidentcrat.executeForm(president_form);
 	std::cout << std::endl;
-	
 	presidentcrat.signForm(president_form);
 	std::cout << president_form;
 	std::cout << std::endl;
-	
 	presidentcrat.executeForm(president_form);
 	std::cout << std::endl;
 	

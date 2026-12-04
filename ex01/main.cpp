@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.cpp                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+        */
+/*   By: tsomchan <tsomchan@student.42bangkok.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/26 19:11:16 by tsomchan          #+#    #+#             */
-/*   Updated: 2026/10/14 16:51:21 by tsomchan         ###   ########.fr       */
+/*   Updated: 2026/12/04 18:07:58 by tsomchan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -57,22 +57,27 @@ int main(void)
 	std::cout << PUR "=== " GRN"CPP05 " CYN"ex01" PUR "\t====== ==== === = = =" NCL << std::endl;
 
 	test_header("test_form");
+	
 	Form test_form("TEST_FORM", 100, 90);
 	std::cout << test_form;
 	std::cout << std::endl;
 
-	test_header("lost_guy");
-	Bureaucrat lost_guy;
-	sign_form_test(test_form, lost_guy);
+	test_header("lazy_guy");
+	
+	Bureaucrat lazy_guy;
+	sign_form_test(test_form, lazy_guy);
 	std::cout << std::endl;
 	
-	test_header("found_guy");
-	Bureaucrat found_guy("found_guy", 100);
-	sign_form_test(test_form, found_guy);
+	test_header("bright_guy");
+	
+	Bureaucrat bright_guy("bright_guy", 10);
+	sign_form_test(test_form, bright_guy);
 	std::cout << std::endl;
 
 	test_header("fresh_guy");
-	sign_form_test(test_form, "fresh_guy", 50);
+
+	sign_form_test(test_form, "fresh_guy", 100);
 	std::cout << std::endl;
+
 	return (0);
 }
