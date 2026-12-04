@@ -6,7 +6,7 @@
 #    By: tsomchan <tsomchan@student.42bangkok.co    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/03/26 18:22:49 by tsomchan          #+#    #+#              #
-#    Updated: 2026/12/01 17:09:07 by tsomchan         ###   ########.fr        #
+#    Updated: 2026/12/04 12:27:37 by tsomchan         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -14,6 +14,7 @@ C++ 		= c++
 C++FLAGS	= -std=c++98 -Wall -Wextra -Werror -std=c++98
 
 NAME 	=	bureaucrat
+SHRUB  	=	Terra_shrubbery
 
 INC		=	.
 INCS	=	Bureaucrat.hpp \
@@ -59,6 +60,11 @@ r: run
 
 run: all
 	./$(NAME)
+	cat $(SHRUB)
+
+s: shrubbery
+Shrubbery:
+	./$(SHRUB)
 
 VFLAGS		=	--leak-check=full --show-leak-kinds=all
 

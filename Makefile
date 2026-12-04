@@ -3,14 +3,15 @@
 #                                                         :::      ::::::::    #
 #    Makefile                                           :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
-#    By: tsomchan <tsomchan@student.42bangkok.com>  +#+  +:+       +#+         #
+#    By: tsomchan <tsomchan@student.42bangkok.co    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/10/14 15:30:28 by tsomchan          #+#    #+#              #
-#    Updated: 2026/12/03 15:50:01 by tsomchan         ###   ########.fr        #
+#    Updated: 2026/12/04 12:28:10 by tsomchan         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-NAME = bureaucrat
+NAME	= bureaucrat
+SHRUB  	= Terra_shrubbery
 
 all: 0 1 2 3
 
@@ -28,6 +29,12 @@ all: 0 1 2 3
 02:
 	make -C ex02/
 	ex02/bureaucrat
+	cat $(SHRUB)
+
+2shrub: 02shrub
+02shrub:
+	make -C ex02/
+	cat $(SHRUB)
 
 3: 03
 03:
